@@ -97,5 +97,5 @@ streamlit run app.py
 
 ## 👨‍💻 Contributors
 
-- **Krushna Khairnar** – Backend (FastAPI), Frontend (Streamlit)  
+- **Utkarsha Jiwane**
 - Team members from Hackathon
